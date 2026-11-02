@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NurseB | Your Health Learning Companion</title>
+
+    <!-- Connect our CSS file -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+<header>
+
+    <div class="logo">NurseB ❤️</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#academy">Academy</a>
+        <a href="#tutor">AI Tutor</a>
+        <a href="#library">Library</a>
+    </nav>
+
+</header>
+
+
+<!-- WELCOME SECTION -->
+<section class="hero">
+
+    <h1>Welcome to NurseB 🩺</h1>
+
+    <p>
+        Your personal health learning companion.
+
+        Discover health knowledge, understand your body,
+        explore nursing concepts and learn something new every day.
+
+        We teach beyond the basics, making medical knowledge
+        simple, interesting and meaningful.
+    </p>
+
+    <button onclick="document.getElementById('academy').scrollIntoView({behavior:'smooth'})">
+
+        Start Learning
+
+    </button>
+
+</section>
+
+
+<!-- HEALTH EDUCATION SECTIONS -->
+<section class="section" id="academy">
+
+    <h2>Explore NurseB</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📚 Health Academy</h3>
+            <p>
+                Explore detailed health lessons and understand
+                how the human body works.
+            </p>
+        </div>
+
+        <div class="card" id="tutor">
+            <h3>🤖 AI Educational Tutor</h3>
+            <p>
+                Ask health education questions and learn
+                through simple, detailed explanations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💡 Deep Health Hacks</h3>
+            <p>
+                Discover practical, evidence-based health tips,
+                hidden medical insights and useful knowledge.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🩺 Nursing Corner</h3>
+            <p>
+                Explore nursing knowledge, clinical concepts
+                and professional learning.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔍 Medical Myths</h3>
+            <p>
+                Separate common health misconceptions
+                from scientific evidence.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🧠 Clinical Case Studies</h3>
+            <p>
+                Learn through educational clinical scenarios
+                and critical thinking exercises.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📝 Health Quizzes</h3>
+            <p>
+                Test your knowledge and discover
+                how much you have learned.
+            </p>
+        </div>
+
+        <div class="card" id="library">
+            <h3>📖 Health Library</h3>
+            <p>
+                Explore health topics and educational
+                resources in one place.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>NurseB ❤️</h3>
+
+    <p>Understand Your Health. Learn Beyond the Basics.</p>
+
+    <p>
+        NurseB is an educational platform.
+        It does not diagnose, prescribe or replace
+        professional medical care.
+    </p>
+
+    <p>© 2026 NurseB. All rights reserved.</p>
+
+</footer>
+
+</body>
+</html>
